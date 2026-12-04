@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 292" width="640" height="292" role="img"><title>ls of apps with telemetry dots. Kanarie itself sends no telemetry. Arie the canary says: I do not sing.</title><style>
+
+svg{--bg:#0a0e0a;--bar:#141a14;--bd:#26332a;--ink:#c8d6c8;--dim:#6f8a73;--g:#4ade80;--a:#fbbf24;--r:#ff6b5e;--hl:#122016}
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;fill:var(--ink);white-space:pre}
+.d{fill:var(--dim)}.g{fill:var(--g)}.a{fill:var(--a)}.r{fill:var(--r)}.b{font-weight:700}
+.cov{fill:var(--bg);transform-box:fill-box;transform-origin:right;transform:scaleX(0);animation:rev 1s steps(24) both}
+@keyframes rev{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+.cur{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.pulse{animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style><rect x="1" y="1" width="638" height="290" rx="10" fill="var(--bg)" stroke="var(--bd)" stroke-width="2"/><path d="M1 11a10 10 0 0 1 10-10h618a10 10 0 0 1 10 10v26H1z" fill="var(--bar)"/><circle cx="22" cy="19" r="6" fill="#ff5f57"/><circle cx="42" cy="19" r="6" fill="#febc2e"/><circle cx="62" cy="19" r="6" fill="#28c840"/><text x="320.0" y="24" text-anchor="middle" class="d" style="font-size:12px">kanarie</text><text x="24" y="70" class="g b">$</text><text x="44" y="70">ls /Applications</text><circle cx="32" cy="97" r="6" class="r"/><text x="52" y="102">Browser.app</text><text x="220" y="102" class="d">sends telemetry</text><circle cx="32" cy="121" r="6" class="r"/><text x="52" y="126">Editor.app</text><text x="220" y="126" class="d">sends telemetry</text><circle cx="32" cy="145" r="6" class="r"/><text x="52" y="150">Chat.app</text><text x="220" y="150" class="d">sends telemetry</text><circle cx="32" cy="169" r="6" class="g"/><text x="52" y="174">Notes.app</text><text x="220" y="174" class="d">quiet</text><circle cx="32" cy="193" r="6" class="g"/><text x="52" y="198">Kanarie.app</text><text x="220" y="198" class="d">quiet. Obviously.</text><text x="24" y="246" class="d">Arie, yellow canary with a blue shield:</text><text x="24" y="270" class="a b">&gt; I do not sing.</text><text x="616" y="270" text-anchor="end" class="d" style="font-size:12px">example names</text></svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 728 250" width="728" height="250" role="img">
+<title>Hikyo: open-source, self-hosted control plane for explicit values across development, staging, and production</title>
+<style>
+
+ svg{--bg:#0b1220;--card:#111b2e;--line:#22314a;--tx:#e6edf7;--mut:#8ea0ba;--acc:#22d3ee;--acc2:#0f3a4a;--ok:#34d399;--ok2:#0f3a2e;--wait:#fbbf24;--track:#1b2940;} 
+text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:var(--tx)}
+.m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace} .mut{fill:var(--mut)} .b{font-weight:700}
+.card{fill:var(--card);stroke:var(--line)} .track{fill:var(--track)}
+.ok{fill:var(--ok)} .acc{fill:var(--acc)}
+.pulse{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(1.5)}}
+.fill{animation:fill 6s ease-out infinite alternate}
+@keyframes fill{from{transform:scaleX(.9)}to{transform:scaleX(1)}}
+.shim{animation:shim 3s linear infinite}
+@keyframes shim{from{transform:translateX(-120px)}to{transform:translateX(560px)}}
+.blink{animation:blink 2.4s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.55}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<defs><clipPath id="c"><rect width="728" height="250" rx="12"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="728" height="250" class="card"/>
+
+<rect width="728" height="250" class="card"/><rect width="5" height="250" class="acc"/>
+<circle cx="34" cy="34" r="5" class="ok pulse"/><circle cx="34" cy="34" r="5" class="ok"/>
+<text x="48" y="40" font-size="12" class="m mut">service / primary</text>
+<text x="28" y="82" font-size="34" class="b">Hikyo</text>
+<text x="28" y="110" font-size="16" style="fill:var(--acc)" class="b">Secrets and configuration you can reason about.</text>
+<text x="28" y="134" font-size="13" class="mut">A fully open-source, self-hosted control plane for explicit values</text>
+<text x="28" y="152" font-size="13" class="mut">across development, staging, and production.</text>
+<text x="28" y="180" font-size="11" class="mut m">ENVIRONMENTS</text><rect x="28" y="196" width="88" height="30" rx="6" fill="var(--ok2)" stroke="var(--ok)"/><text x="52" y="216" font-size="13" class="m">dev</text><circle cx="40" cy="211" r="4" class="ok"/><rect x="128" y="196" width="88" height="30" rx="6" fill="var(--ok2)" stroke="var(--ok)"/><text x="152" y="216" font-size="13" class="m">staging</text><circle cx="140" cy="211" r="4" class="ok"/><rect x="228" y="196" width="88" height="30" rx="6" fill="var(--ok2)" stroke="var(--ok)"/><text x="252" y="216" font-size="13" class="m">prod</text><circle cx="240" cy="211" r="4" class="ok"/>
+<text x="440" y="82" font-size="11" class="mut m">HEALTH</text>
+<rect x="440" y="92" width="260" height="12" rx="6.0" class="track"/>
+<clipPath id="hb"><rect x="440" y="92" width="249.6" height="12" rx="6.0"/></clipPath>
+<g clip-path="url(#hb)"><rect x="440" y="92" width="260" height="12" class="ok fill" style="transform-origin:440px 92px"/>
+<rect x="380" y="92" width="60" height="12" fill="#fff" opacity=".35" class="shim"/></g>
+<text x="440" y="124" font-size="12" class="m">healthy · shipping</text>
+<text x="440" y="164" font-size="30" class="b m" style="fill:var(--acc)">906</text><text x="440" y="184" font-size="12" class="mut">merged PRs by Dunky13 in Hikyo-Org</text>
+<text x="440" y="214" font-size="12" class="m mut">Go · MPL-2.0</text>
+<text x="700" y="238" text-anchor="end" font-size="12" class="m" style="fill:var(--acc)">open service →</text>
+</g></svg>

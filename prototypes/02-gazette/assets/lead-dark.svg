@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" width="800" height="330" role="img"><title>Hikyo: a self-hosted control plane with dev, staging and prod columns</title>
+<style>
+
+ svg{--paper:#1f2022;--ink:#ece4d3;--red:#ee7066;--mute:#a79e8d;--rule:#ece4d3;--tint:#2b2c2e;--blue:#6aa0e6;--yel:#f2c220;} 
+.bg{fill:var(--paper)}.t{font-family:Georgia,'Times New Roman',serif;fill:var(--ink)}
+.m{fill:var(--mute)}.r{fill:var(--red)}.k{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:var(--ink)}
+.rule{stroke:var(--rule);fill:none}.tint{fill:var(--tint)}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+@keyframes fd{0%,100%{opacity:.35}50%{opacity:1}}.cur{animation:fd 3s ease-in-out infinite}</style>
+<rect class="bg" width="800" height="330"/>
+<text class="t r" x="40" y="40" font-size="13" font-weight="700" letter-spacing="3">LEAD STORY · OPEN SOURCE</text>
+<text class="t" x="40" y="86" font-size="34" font-weight="700">Hikyo: secrets and</text>
+<text class="t" x="40" y="126" font-size="34" font-weight="700">configuration you</text>
+<text class="t" x="40" y="166" font-size="34" font-weight="700">can reason about</text>
+<line class="rule" x1="40" x2="440" y1="184" y2="184" stroke-width="1"/>
+<text class="t" x="40" y="212" font-size="16" font-style="italic">A fully open-source, self-hosted control</text>
+<text class="t" x="40" y="234" font-size="16" font-style="italic">plane for explicit values across development,</text>
+<text class="t" x="40" y="256" font-size="16" font-style="italic">staging, and production.</text>
+<text class="t m" x="40" y="292" font-size="13">By Marc Went · MPL-2.0 · Go · 906 merged PRs</text>
+<text class="t r" x="40" y="314" font-size="14" font-weight="700">Read the full story at hikyo.app →</text>
+<line class="rule" x1="480" x2="480" y1="30" y2="310" stroke-width="1"/>
+<g transform="translate(510,40)">
+<text class="t m" x="125" y="0" font-size="11" letter-spacing="2" text-anchor="middle">FIG. 1 · THREE ENVIRONMENTS</text>
+<g stroke="var(--ink)" stroke-width="1.5">
+<rect class="tint" x="0" y="18" width="80" height="210"/><rect class="tint" x="85" y="18" width="80" height="210"/><rect class="tint" x="170" y="18" width="80" height="210"/></g>
+<g class="t" font-size="13" font-weight="700" text-anchor="middle"><text x="40" y="42">dev</text><text x="125" y="42">staging</text><text x="210" y="42">prod</text></g>
+<g fill="var(--ink)"><rect x="12" y="60" width="56" height="8"/><rect x="12" y="80" width="40" height="8"/><rect x="12" y="100" width="50" height="8"/><rect x="12" y="120" width="34" height="8"/>
+<rect x="97" y="60" width="56" height="8"/><rect x="97" y="80" width="40" height="8"/><rect x="97" y="100" width="50" height="8"/><rect x="97" y="120" width="34" height="8"/>
+<rect x="182" y="60" width="56" height="8"/><rect x="182" y="80" width="40" height="8"/><rect x="182" y="100" width="50" height="8"/><rect x="182" y="120" width="34" height="8"/></g>
+<rect class="cur" fill="var(--red)" x="182" y="140" width="56" height="8"/><rect fill="var(--red)" x="97" y="140" width="56" height="8" opacity=".6"/><rect fill="var(--red)" x="12" y="140" width="56" height="8" opacity=".6"/>
+<text class="t m" x="125" y="262" font-size="12" font-style="italic" text-anchor="middle">Explicit values, side by side.</text>
+</g>
+</svg>

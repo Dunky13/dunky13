@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" width="400" height="340" role="img"><title>Agent Job Queue: heavy commands wait their turn</title>
+<style>
+/*@light*/ svg{--paper:#f4ecd8;--ink:#161411;--red:#b3261e;--mute:#5c5446;--rule:#161411;--tint:#e8dec5;--blue:#2b5fa8;--yel:#f2c220;} /*@end*/
+/*@dark*/ svg{--paper:#1f2022;--ink:#ece4d3;--red:#ee7066;--mute:#a79e8d;--rule:#ece4d3;--tint:#2b2c2e;--blue:#6aa0e6;--yel:#f2c220;} /*@end*/
+.bg{fill:var(--paper)}.t{font-family:Georgia,'Times New Roman',serif;fill:var(--ink)}
+.m{fill:var(--mute)}.r{fill:var(--red)}.k{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:var(--ink)}
+.rule{stroke:var(--rule);fill:none}.tint{fill:var(--tint)}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+@keyframes sl{0%{transform:translateX(0)}100%{transform:translateX(14px)}}.q{animation:sl 3s ease-in-out infinite alternate}</style>
+<rect class="bg" width="400" height="340"/>
+<text class="t r" x="24" y="34" font-size="12" font-weight="700" letter-spacing="3">SECOND STORY · macOS</text>
+<text class="t" x="24" y="68" font-size="25" font-weight="700">Agents Queue Politely,</text>
+<text class="t" x="24" y="98" font-size="25" font-weight="700">Mac Stays Within Limits</text>
+<line class="rule" x1="24" x2="376" y1="112" y2="112" stroke-width="1"/>
+<text class="t" x="24" y="136" font-size="14" font-style="italic">Agents read, reason and edit concurrently.</text>
+<text class="t" x="24" y="156" font-size="14" font-style="italic">Builds, test suites and type checks wait.</text>
+<g stroke="var(--ink)" stroke-width="1.5"><rect class="tint" x="24" y="176" width="352" height="26"/></g>
+<text class="t" x="36" y="194" font-size="12" font-weight="700">Menu bar</text>
+<g fill="var(--ink)"><rect x="150" y="186" width="30" height="8"/><rect x="190" y="186" width="30" height="8"/><rect class="q" x="230" y="186" width="30" height="8" fill="var(--red)"/><rect x="270" y="186" width="30" height="8" opacity=".4"/><rect x="310" y="186" width="30" height="8" opacity=".4"/></g>
+<text class="k" x="24" y="236" font-size="12">agent-heavy run --label '…' -- &lt;cmd&gt;</text>
+<text class="t m" x="24" y="262" font-size="12">Plus an optional private phone dashboard.</text>
+<text class="t m" x="24" y="282" font-size="12">Install: DMG from the homepage · MIT</text>
+<text class="t r" x="24" y="316" font-size="13" font-weight="700">Continued on page AJQ →</text>
+</svg>

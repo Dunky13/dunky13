@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 334" width="640" height="334" role="img"><title>hikyo inspect: Hikyo, secrets and configuration you can reason about. Open-source, self-hosted control plane. MPL-2.0, Go, 906 merged PRs</title><style>
+svg{--bg:#fbfaf6;--bar:#ece9df;--bd:#d6d2c4;--ink:#1f2328;--dim:#6a6f76;--g:#1a7f37;--a:#9a5b00;--r:#c0392b;--hl:#e8efe4}
+
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;fill:var(--ink);white-space:pre}
+.d{fill:var(--dim)}.g{fill:var(--g)}.a{fill:var(--a)}.r{fill:var(--r)}.b{font-weight:700}
+.cov{fill:var(--bg);transform-box:fill-box;transform-origin:right;transform:scaleX(0);animation:rev 1s steps(24) both}
+@keyframes rev{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+.cur{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.pulse{animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style><rect x="1" y="1" width="638" height="332" rx="10" fill="var(--bg)" stroke="var(--bd)" stroke-width="2"/><path d="M1 11a10 10 0 0 1 10-10h618a10 10 0 0 1 10 10v26H1z" fill="var(--bar)"/><circle cx="22" cy="19" r="6" fill="#ff5f57"/><circle cx="42" cy="19" r="6" fill="#febc2e"/><circle cx="62" cy="19" r="6" fill="#28c840"/><text x="320.0" y="24" text-anchor="middle" class="d" style="font-size:12px">hikyo</text><text x="24" y="70" class="g b">$</text><text x="44" y="70">hikyo inspect</text><text x="24" y="102" class="d">name</text><text x="130" y="102" class="b">Hikyo</text><text x="24" y="126" class="d">about</text><text x="130" y="126" class="">Secrets and configuration you can reason about.</text><text x="24" y="150" class="d">kind</text><text x="130" y="150" class="">fully open-source, self-hosted control plane</text><text x="24" y="174" class="d">values</text><text x="130" y="174" class="">explicit, per environment</text><text x="24" y="198" class="d">license</text><text x="130" y="198" class="">MPL-2.0</text><text x="24" y="222" class="d">language</text><text x="130" y="222" class="">Go</text><text x="24" y="246" class="d">merged</text><text x="130" y="246" class="g">906 PRs by Dunky13 in Hikyo-Org</text><text x="24" y="270" class="d">docs</text><text x="130" y="270" class="a">hikyo.app/docs</text><circle cx="30" cy="310" r="6" class="g"/><text x="44" y="315" class="d" style="font-size:12px">development</text><circle cx="180" cy="310" r="6" class="a"/><text x="194" y="315" class="d" style="font-size:12px">staging</text><circle cx="330" cy="310" r="6" class="r"/><text x="344" y="315" class="d" style="font-size:12px">production</text></svg>

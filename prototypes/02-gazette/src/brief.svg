@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 190" width="800" height="190" role="img"><title>In brief: also built projects</title>
+<style>
+/*@light*/ svg{--paper:#f4ecd8;--ink:#161411;--red:#b3261e;--mute:#5c5446;--rule:#161411;--tint:#e8dec5;--blue:#2b5fa8;--yel:#f2c220;} /*@end*/
+/*@dark*/ svg{--paper:#1f2022;--ink:#ece4d3;--red:#ee7066;--mute:#a79e8d;--rule:#ece4d3;--tint:#2b2c2e;--blue:#6aa0e6;--yel:#f2c220;} /*@end*/
+.bg{fill:var(--paper)}.t{font-family:Georgia,'Times New Roman',serif;fill:var(--ink)}
+.m{fill:var(--mute)}.r{fill:var(--red)}.k{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:var(--ink)}
+.rule{stroke:var(--rule);fill:none}.tint{fill:var(--tint)}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<rect class="bg" width="800" height="190"/>
+<line class="rule" x1="40" x2="760" y1="14" y2="14" stroke-width="3"/>
+<text class="t" x="40" y="42" font-size="20" font-weight="700" letter-spacing="2">IN BRIEF · ALSO BUILT</text>
+<line class="rule" x1="40" x2="760" y1="52" y2="52" stroke-width="1"/>
+<g class="t" font-size="13">
+<text x="40" y="82"><tspan font-weight="700" class="r">FILABRIDGE</tspan> Printers meet Spoolman.</text>
+<text x="40" y="106"><tspan font-weight="700" class="r">SVG DARK/LIGHT POLYMORPH</tspan></text>
+<text x="40" y="130"><tspan font-weight="700" class="r">NOTARY WATCH</tspan> SwiftUI notarization dashboard.</text>
+<text x="40" y="154"><tspan font-weight="700" class="r">MARK FILES AS</tspan> Chrome extension for PRs.</text>
+<text x="410" y="82"><tspan font-weight="700" class="r">PROXMOX + OPNSENSE</tspan> Container dashboard.</text>
+<text x="410" y="106"><tspan font-weight="700" class="r">POPUL8</tspan> CSV + SVG templates to print.</text>
+<text x="410" y="130"><tspan font-weight="700" class="r">OUTLOOK_UNSAFELINK</tspan> Removes safelinks.</text></g>
+<line class="rule" x1="40" x2="760" y1="172" y2="172" stroke-width="1"/>
+<line class="rule" x1="400" x2="400" y1="64" y2="162" stroke-width="1"/>
+</svg>

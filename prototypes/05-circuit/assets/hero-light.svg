@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" role="img">
+<title>Circuit board: chip DUNKY13 MW-2011 wired to U1 HIKYO, U2 AJQ and U3 KANARIE</title>
+<style>
+svg{--bg:#fbfdff;--grid:#dbe6f5;--trace:#1d4ed8;--pulse:#dc2626;--ink:#0f2a5c;--dim:#46618f;--pkg:#eef4ff;--pad:#1d4ed8;--hole:#fff;--acc:#dc2626;}
+
+.bg{fill:var(--bg)}.gr{stroke:var(--grid);stroke-width:1;fill:none}
+.t{stroke:var(--trace);stroke-width:4;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.p{stroke:var(--pulse);stroke-width:4;fill:none;stroke-linecap:round;stroke-dasharray:14 186;animation:fl 3s linear infinite}
+.p2{animation-delay:-1s}.p3{animation-delay:-2s}
+@keyframes fl{to{stroke-dashoffset:-200}}
+.pk{fill:var(--pkg);stroke:var(--ink);stroke-width:2.5}
+.pd{fill:var(--pad)}.hl{fill:var(--hole);stroke:var(--ink);stroke-width:2}
+.ink{fill:var(--ink)}.dim{fill:var(--dim)}.acc{fill:var(--acc)}.ln{stroke:var(--ink);stroke-width:2;fill:none}.ac{stroke:var(--acc);stroke-width:2;fill:none}
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (prefers-reduced-motion:reduce){*{animation:none !important}}
+</style>
+<rect class="bg" width="800" height="380"/>
+<path class="gr" d="M0 0V380M40 0V380M80 0V380M120 0V380M160 0V380M200 0V380M240 0V380M280 0V380M320 0V380M360 0V380M400 0V380M440 0V380M480 0V380M520 0V380M560 0V380M600 0V380M640 0V380M680 0V380M720 0V380M760 0V380M800 0V380M0 0H800M0 40H800M0 80H800M0 120H800M0 160H800M0 200H800M0 240H800M0 280H800M0 320H800M0 360H800"/>
+<path class="t" d="M340 190H228"/><path class="t" d="M460 170H515L545 95H580"/><path class="t" d="M460 195H515L545 285H580"/><path class="t" d="M400 220V330H300" opacity=".5"/><path class="t" d="M430 220V345H560" opacity=".5"/><path class="t" d="M370 140V45H520" opacity=".5"/><circle class="pd" cx="300" cy="330" r="6"/><circle class="pd" cx="560" cy="345" r="6"/><circle class="pd" cx="520" cy="45" r="6"/><path class="p" d="M340 190H228"/><path class="p p2" d="M460 170H515L545 95H580"/><path class="p p3" d="M460 195H515L545 285H580"/><rect class="pk" x="20" y="90" width="210" height="200" rx="6"/><circle class="pd" cx="20" cy="112" r="5"/><circle class="pd" cx="20" cy="134" r="5"/><circle class="pd" cx="20" cy="156" r="5"/><circle class="pd" cx="20" cy="178" r="5"/><circle class="pd" cx="20" cy="200" r="5"/><circle class="pd" cx="20" cy="222" r="5"/><circle class="pd" cx="20" cy="244" r="5"/><circle class="pd" cx="20" cy="266" r="5"/><circle class="pd" cx="230" cy="112" r="5"/><circle class="pd" cx="230" cy="134" r="5"/><circle class="pd" cx="230" cy="156" r="5"/><circle class="pd" cx="230" cy="178" r="5"/><circle class="pd" cx="230" cy="200" r="5"/><circle class="pd" cx="230" cy="222" r="5"/><circle class="pd" cx="230" cy="244" r="5"/><circle class="pd" cx="230" cy="266" r="5"/>
+<circle class="ln" cx="42" cy="108" r="6"/>
+<text class="s ink" x="125" y="185" text-anchor="middle" font-size="30" font-weight="800">HIKYO</text>
+<text class="m dim" x="125" y="212" text-anchor="middle" font-size="15">U1 · config plane</text>
+<text class="m acc" x="125" y="240" text-anchor="middle" font-size="14">HKY-001</text>
+<rect class="pk" x="580" y="50" width="200" height="110" rx="6"/><circle class="pd" cx="580" cy="66" r="5"/><circle class="pd" cx="580" cy="92" r="5"/><circle class="pd" cx="580" cy="118" r="5"/><circle class="pd" cx="580" cy="144" r="5"/>
+<text class="s ink" x="690" y="100" text-anchor="middle" font-size="28" font-weight="800">AJQ</text>
+<text class="m dim" x="690" y="124" text-anchor="middle" font-size="15">U2 · job queue</text>
+<text class="m acc" x="690" y="146" text-anchor="middle" font-size="14">AJQ-002</text>
+<rect class="pk" x="580" y="230" width="200" height="110" rx="6"/><circle class="pd" cx="580" cy="246" r="5"/><circle class="pd" cx="580" cy="272" r="5"/><circle class="pd" cx="580" cy="298" r="5"/><circle class="pd" cx="580" cy="324" r="5"/>
+<text class="s ink" x="690" y="280" text-anchor="middle" font-size="26" font-weight="800">KANARIE</text>
+<text class="m dim" x="690" y="304" text-anchor="middle" font-size="15">U3 · telemetry</text>
+<text class="m acc" x="690" y="326" text-anchor="middle" font-size="14">KAN-003</text>
+<rect class="pk" x="340" y="140" width="120" height="80" rx="4"/><circle class="pd" cx="340" cy="150" r="4"/><circle class="pd" cx="340" cy="170" r="4"/><circle class="pd" cx="340" cy="190" r="4"/><circle class="pd" cx="340" cy="210" r="4"/><circle class="pd" cx="460" cy="150" r="4"/><circle class="pd" cx="460" cy="170" r="4"/><circle class="pd" cx="460" cy="190" r="4"/><circle class="pd" cx="460" cy="210" r="4"/>
+<circle class="ac" cx="356" cy="156" r="5"/>
+<text class="m ink" x="400" y="176" text-anchor="middle" font-size="14" font-weight="700">DUNKY13</text>
+<text class="m acc" x="400" y="197" text-anchor="middle" font-size="14">MW-2011</text>
+<circle class="hl" cx="40" cy="345" r="9"/><circle class="ln" cx="40" cy="345" r="14" stroke-dasharray="3 3"/><circle class="hl" cx="760" cy="30" r="9"/><circle class="ln" cx="760" cy="30" r="14" stroke-dasharray="3 3"/><circle class="hl" cx="40" cy="40" r="9"/><circle class="ln" cx="40" cy="40" r="14" stroke-dasharray="3 3"/>
+<text class="m dim" x="70" y="350" font-size="13">REV A · since 2011</text>
+<text class="m dim" x="760" y="365" text-anchor="end" font-size="13">went.io</text>
+</svg>

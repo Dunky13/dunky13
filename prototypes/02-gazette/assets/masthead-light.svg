@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 150" width="800" height="150" role="img"><title>The Dunky13 Gazette, Netherlands edition, 4 December 2026</title>
+<style>
+ svg{--paper:#f4ecd8;--ink:#161411;--red:#b3261e;--mute:#5c5446;--rule:#161411;--tint:#e8dec5;--blue:#2b5fa8;--yel:#f2c220;} 
+
+.bg{fill:var(--paper)}.t{font-family:Georgia,'Times New Roman',serif;fill:var(--ink)}
+.m{fill:var(--mute)}.r{fill:var(--red)}.k{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:var(--ink)}
+.rule{stroke:var(--rule);fill:none}.tint{fill:var(--tint)}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<rect class="bg" width="800" height="150"/>
+<text class="t m" x="40" y="30" font-size="12" letter-spacing="2">VOL. I · NO. 13</text>
+<text class="t m" x="760" y="30" font-size="12" letter-spacing="2" text-anchor="end">FREE · OPEN SOURCE</text>
+<text class="t" x="400" y="86" font-size="54" font-weight="700" text-anchor="middle">The Dunky13 Gazette</text>
+<line class="rule" x1="40" x2="760" y1="102" y2="102" stroke-width="3"/>
+<line class="rule" x1="40" x2="760" y1="107" y2="107" stroke-width="1"/>
+<text class="t" x="400" y="128" font-size="13" font-style="italic" text-anchor="middle">Netherlands edition · 4 December 2026</text>
+<line class="rule" x1="40" x2="760" y1="138" y2="138" stroke-width="1"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 356 250" width="356" height="250" role="img">
+<title>Kanarie: a free, open-source macOS menu bar app that lists your software and which of it sends telemetry</title>
+<style>
+ svg{--bg:#f6f8fb;--card:#ffffff;--line:#d5dce6;--tx:#0f1b2d;--mut:#5b6b82;--acc:#2563eb;--acc2:#dbe7ff;--ok:#16a34a;--ok2:#dcf5e4;--wait:#d97706;--track:#e3e9f1;} 
+
+text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:var(--tx)}
+.m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace} .mut{fill:var(--mut)} .b{font-weight:700}
+.card{fill:var(--card);stroke:var(--line)} .track{fill:var(--track)}
+.ok{fill:var(--ok)} .acc{fill:var(--acc)}
+.pulse{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(1.5)}}
+.fill{animation:fill 6s ease-out infinite alternate}
+@keyframes fill{from{transform:scaleX(.9)}to{transform:scaleX(1)}}
+.shim{animation:shim 3s linear infinite}
+@keyframes shim{from{transform:translateX(-120px)}to{transform:translateX(560px)}}
+.blink{animation:blink 2.4s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.55}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<defs><clipPath id="c"><rect width="356" height="250" rx="12"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="356" height="250" class="card"/>
+
+<rect width="356" height="250" class="card"/><rect width="356" height="4" class="acc"/>
+<circle cx="34" cy="30" r="5" class="ok pulse"/><circle cx="34" cy="30" r="5" class="ok"/>
+<text x="48" y="34" font-size="12" class="m mut">service / scanner</text>
+<text x="28" y="68" font-size="24" class="b">Kanarie</text>
+<text x="28" y="88" font-size="12" class="mut">Lists your Mac's software and which of it sends telemetry.</text>
+<text x="28" y="116" font-size="10" class="m mut">illustrative scan</text><circle cx="36" cy="132" r="8" fill="var(--ok)"/><circle cx="66" cy="132" r="8" fill="var(--ok)"/><circle cx="96" cy="132" r="8" fill="var(--wait)"/><circle cx="126" cy="132" r="8" fill="var(--ok)"/><circle cx="156" cy="132" r="8" fill="#ef4444"/><circle cx="186" cy="132" r="8" fill="var(--ok)"/><circle cx="216" cy="132" r="8" fill="var(--wait)"/><circle cx="246" cy="132" r="8" fill="var(--ok)"/><circle cx="276" cy="132" r="8" fill="var(--ok)"/><circle cx="306" cy="132" r="8" fill="#ef4444"/>
+<rect x="28" y="160" width="300" height="10" rx="5.0" class="track"/>
+<clipPath id="kb"><rect x="28" y="160" width="300" height="10" rx="5.0"/></clipPath>
+<g clip-path="url(#kb)"><rect x="28" y="160" width="300" height="10" class="ok fill" style="transform-origin:28px 160px"/>
+<rect x="-32" y="160" width="60" height="10" fill="#fff" opacity=".35" class="shim"/></g>
+<text x="28" y="190" font-size="11" class="m">scanning apps…</text>
+<text x="28" y="214" font-size="11" class="mut">Kanarie itself sends no telemetry. Obviously.</text>
+<text x="332" y="190" text-anchor="end" font-size="11" class="m" style="fill:var(--acc)">free · open source →</text>
+<text x="28" y="236" font-size="11" class="m mut">brew install --cask dunky13/kanarie/kanarie</text>
+</g></svg>

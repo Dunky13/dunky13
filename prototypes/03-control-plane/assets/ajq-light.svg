@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 356 250" width="356" height="250" role="img">
+<title>Agent Job Queue: a shared job queue and macOS menu-bar app that keeps parallel coding agents within your machine's limits</title>
+<style>
+ svg{--bg:#f6f8fb;--card:#ffffff;--line:#d5dce6;--tx:#0f1b2d;--mut:#5b6b82;--acc:#2563eb;--acc2:#dbe7ff;--ok:#16a34a;--ok2:#dcf5e4;--wait:#d97706;--track:#e3e9f1;} 
+
+text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:var(--tx)}
+.m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace} .mut{fill:var(--mut)} .b{font-weight:700}
+.card{fill:var(--card);stroke:var(--line)} .track{fill:var(--track)}
+.ok{fill:var(--ok)} .acc{fill:var(--acc)}
+.pulse{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(1.5)}}
+.fill{animation:fill 6s ease-out infinite alternate}
+@keyframes fill{from{transform:scaleX(.9)}to{transform:scaleX(1)}}
+.shim{animation:shim 3s linear infinite}
+@keyframes shim{from{transform:translateX(-120px)}to{transform:translateX(560px)}}
+.blink{animation:blink 2.4s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.55}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<defs><clipPath id="c"><rect width="356" height="250" rx="12"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="356" height="250" class="card"/>
+
+<rect width="356" height="250" class="card"/><rect width="356" height="4" class="acc"/>
+<circle cx="34" cy="30" r="5" class="ok pulse"/><circle cx="34" cy="30" r="5" class="ok"/>
+<text x="48" y="34" font-size="12" class="m mut">service / queue</text>
+<text x="28" y="68" font-size="24" class="b">Agent Job Queue</text>
+<text x="28" y="88" font-size="12" class="mut">Keeps parallel coding agents within your machine's limits.</text>
+<line x1="24" x2="332" y1="176" y2="176" stroke="var(--line)"/><rect x="28" y="146" width="18" height="30" rx="2" class="acc"/><rect x="28" y="146" width="18" height="0" rx="2" fill="var(--wait)" class="blink" opacity=".85"/><rect x="53" y="146" width="18" height="30" rx="2" class="acc"/><rect x="53" y="141" width="18" height="5" rx="2" fill="var(--wait)" class="blink" opacity=".85"/><rect x="78" y="136" width="18" height="40" rx="2" class="acc"/><rect x="78" y="126" width="18" height="10" rx="2" fill="var(--wait)" class="blink" opacity=".85"/><rect x="103" y="136" width="18" height="40" rx="2" class="acc"/><rect x="103" y="121" width="18" height="15" rx="2" fill="var(--wait)" class="blink" opacity=".85"/><rect x="128" y="146" width="18" height="30" rx="2" class="acc"/><rect x="128" y="136" width="18" height="10" rx="2" fill="var(--wait)" class="blink" opacity=".85"/><rect x="153" y="136" width="18" height="40" rx="2" class="acc"/><rect x="153" y="131" width="18" height="5" rx="2" fill="var(--wait)" class="blink" opacity=".85"/><rect x="178" y="136" width="18" height="40" rx="2" class="acc"/><rect x="178" y="121" width="18" height="15" rx="2" fill="var(--wait)" class="blink" opacity=".85"/><rect x="203" y="146" width="18" height="30" rx="2" class="acc"/><rect x="203" y="126" width="18" height="20" rx="2" fill="var(--wait)" class="blink" opacity=".85"/><rect x="228" y="136" width="18" height="40" rx="2" class="acc"/><rect x="228" y="126" width="18" height="10" rx="2" fill="var(--wait)" class="blink" opacity=".85"/><rect x="253" y="136" width="18" height="40" rx="2" class="acc"/><rect x="253" y="131" width="18" height="5" rx="2" fill="var(--wait)" class="blink" opacity=".85"/><rect x="278" y="136" width="18" height="40" rx="2" class="acc"/><rect x="278" y="136" width="18" height="0" rx="2" fill="var(--wait)" class="blink" opacity=".85"/><rect x="303" y="146" width="18" height="30" rx="2" class="acc"/><rect x="303" y="136" width="18" height="10" rx="2" fill="var(--wait)" class="blink" opacity=".85"/>
+<text x="28" y="108" font-size="10" class="m mut">illustrative slots</text>
+<rect x="28" y="190" width="10" height="10" rx="2" class="acc"/><text x="44" y="199" font-size="11" class="m">running</text>
+<rect x="112" y="190" width="10" height="10" rx="2" fill="var(--wait)"/><text x="128" y="199" font-size="11" class="m">waiting</text>
+<text x="28" y="228" font-size="11" class="m mut">agent-heavy run --label '…' -- &lt;cmd&gt;</text>
+<text x="332" y="199" text-anchor="end" font-size="11" class="m" style="fill:var(--acc)">MIT →</text>
+</g></svg>

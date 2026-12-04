@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" width="400" height="340" role="img"><title>Kanarie: Arie the canary with a blue shield</title>
+<style>
+/*@light*/ svg{--paper:#f4ecd8;--ink:#161411;--red:#b3261e;--mute:#5c5446;--rule:#161411;--tint:#e8dec5;--blue:#2b5fa8;--yel:#f2c220;} /*@end*/
+/*@dark*/ svg{--paper:#1f2022;--ink:#ece4d3;--red:#ee7066;--mute:#a79e8d;--rule:#ece4d3;--tint:#2b2c2e;--blue:#6aa0e6;--yel:#f2c220;} /*@end*/
+.bg{fill:var(--paper)}.t{font-family:Georgia,'Times New Roman',serif;fill:var(--ink)}
+.m{fill:var(--mute)}.r{fill:var(--red)}.k{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:var(--ink)}
+.rule{stroke:var(--rule);fill:none}.tint{fill:var(--tint)}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+@keyframes bb{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}.arie{animation:bb 4s ease-in-out infinite}</style>
+<rect class="bg" width="400" height="340"/>
+<text class="t r" x="24" y="34" font-size="12" font-weight="700" letter-spacing="3">THIRD STORY · macOS</text>
+<text class="t" x="24" y="68" font-size="25" font-weight="700">Canary Does Not Sing,</text>
+<text class="t" x="24" y="98" font-size="25" font-weight="700">Tells You Who Does</text>
+<line class="rule" x1="24" x2="376" y1="112" y2="112" stroke-width="1"/>
+<g transform="translate(24,126)"><g class="arie">
+<ellipse cx="55" cy="68" rx="40" ry="34" fill="var(--yel)" stroke="var(--ink)" stroke-width="2"/>
+<circle cx="86" cy="40" r="20" fill="var(--yel)" stroke="var(--ink)" stroke-width="2"/>
+<path d="M104 38 L124 44 L104 48 Z" fill="#e98a1a" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="92" cy="35" r="3" fill="#161411"/>
+<path d="M30 70 Q16 62 8 76 Q20 84 34 82 Z" fill="var(--yel)" stroke="var(--ink)" stroke-width="2"/>
+<path d="M44 52 h22 v18 q0 12 -11 16 q-11 -4 -11 -16 z" fill="var(--blue)" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M55 58 v22 M47 66 h16" stroke="#fff" stroke-width="1.5"/>
+<path d="M48 100 v10 M64 100 v10" stroke="#e98a1a" stroke-width="3"/></g></g>
+<text class="t m" x="24" y="258" font-size="11" font-style="italic">Arie, our correspondent.</text>
+<text class="t" x="160" y="170" font-size="15" font-style="italic">“I do not sing.”</text>
+<text class="t" x="160" y="200" font-size="14" font-style="italic">“Kanarie itself sends no</text>
+<text class="t" x="160" y="220" font-size="14" font-style="italic">telemetry. Obviously.”</text>
+<text class="t m" x="160" y="246" font-size="12">Lists your Mac's software, shows</text>
+<text class="t m" x="160" y="263" font-size="12">which sends telemetry, and how to</text>
+<text class="t m" x="160" y="280" font-size="12">switch it off. Free, open source.</text>
+<text class="t r" x="24" y="316" font-size="13" font-weight="700">Continued on page Kanarie →</text>
+</svg>

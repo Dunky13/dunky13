@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 728 290" width="728" height="290" role="img">
+<title>Also built: secondary services table</title>
+<style>
+
+ svg{--bg:#0b1220;--card:#111b2e;--line:#22314a;--tx:#e6edf7;--mut:#8ea0ba;--acc:#22d3ee;--acc2:#0f3a4a;--ok:#34d399;--ok2:#0f3a2e;--wait:#fbbf24;--track:#1b2940;} 
+text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:var(--tx)}
+.m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace} .mut{fill:var(--mut)} .b{font-weight:700}
+.card{fill:var(--card);stroke:var(--line)} .track{fill:var(--track)}
+.ok{fill:var(--ok)} .acc{fill:var(--acc)}
+.pulse{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(1.5)}}
+.fill{animation:fill 6s ease-out infinite alternate}
+@keyframes fill{from{transform:scaleX(.9)}to{transform:scaleX(1)}}
+.shim{animation:shim 3s linear infinite}
+@keyframes shim{from{transform:translateX(-120px)}to{transform:translateX(560px)}}
+.blink{animation:blink 2.4s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.55}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<defs><clipPath id="c"><rect width="728" height="290" rx="12"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="728" height="290" class="card"/>
+<rect width="728" height="290" fill="var(--bg)"/><text x="24" y="28" font-size="11" class="m mut">SERVICE</text><text x="270" y="28" font-size="11" class="m mut">DESCRIPTION</text><text x="704" y="28" text-anchor="end" font-size="11" class="m mut">STATUS</text><line x1="16" x2="712" y1="38" y2="38" stroke="var(--line)"/><circle cx="30" cy="57" r="5" fill="var(--ok)"/><text x="46" y="62" font-size="13" class="b">FilaBridge</text><text x="270" y="62" font-size="12" class="mut">Go · PrusaLink printers + Spoolman filament inventory</text><text x="704" y="62" text-anchor="end" font-size="12" class="m" style="fill:var(--ok)">built</text><line x1="16" x2="712" y1="76" y2="76" stroke="var(--line)" opacity=".5"/><circle cx="30" cy="91" r="5" fill="var(--wait)"/><text x="46" y="96" font-size="13" class="b">SVG dark/light polymorph</text><text x="270" y="96" font-size="12" class="mut"></text><text x="704" y="96" text-anchor="end" font-size="12" class="m" style="fill:var(--wait)">link pending</text><line x1="16" x2="712" y1="110" y2="110" stroke="var(--line)" opacity=".5"/><circle cx="30" cy="125" r="5" fill="var(--ok)"/><text x="46" y="130" font-size="13" class="b">Notary Watch</text><text x="270" y="130" font-size="12" class="mut">SwiftUI macOS · Apple notarization submissions</text><text x="704" y="130" text-anchor="end" font-size="12" class="m" style="fill:var(--ok)">built</text><line x1="16" x2="712" y1="144" y2="144" stroke="var(--line)" opacity=".5"/><circle cx="30" cy="159" r="5" fill="var(--ok)"/><text x="46" y="164" font-size="13" class="b">Mark Files As</text><text x="270" y="164" font-size="12" class="mut">Chrome extension · mark PR files as viewed</text><text x="704" y="164" text-anchor="end" font-size="12" class="m" style="fill:var(--ok)">built</text><line x1="16" x2="712" y1="178" y2="178" stroke="var(--line)" opacity=".5"/><circle cx="30" cy="193" r="5" fill="var(--ok)"/><text x="46" y="198" font-size="13" class="b">Proxmox + OPNsense dashboard</text><text x="270" y="198" font-size="12" class="mut">Go · LXC inventory, VMIDs, DHCP, Caddy</text><text x="704" y="198" text-anchor="end" font-size="12" class="m" style="fill:var(--ok)">built</text><line x1="16" x2="712" y1="212" y2="212" stroke="var(--line)" opacity=".5"/><circle cx="30" cy="227" r="5" fill="var(--ok)"/><text x="46" y="232" font-size="13" class="b">Popul8</text><text x="270" y="232" font-size="12" class="mut">CSV data + SVG templates into print-ready pages</text><text x="704" y="232" text-anchor="end" font-size="12" class="m" style="fill:var(--ok)">built</text><line x1="16" x2="712" y1="246" y2="246" stroke="var(--line)" opacity=".5"/><circle cx="30" cy="261" r="5" fill="var(--ok)"/><text x="46" y="266" font-size="13" class="b">outlook_unsafelink</text><text x="270" y="266" font-size="12" class="mut">removes Outlook safelinks</text><text x="704" y="266" text-anchor="end" font-size="12" class="m" style="fill:var(--ok)">built</text>
+</g></svg>

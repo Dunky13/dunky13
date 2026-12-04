@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 728 110" width="728" height="110" role="img">
+<title>dunky13 / control plane</title>
+<style>
+ svg{--bg:#f6f8fb;--card:#ffffff;--line:#d5dce6;--tx:#0f1b2d;--mut:#5b6b82;--acc:#2563eb;--acc2:#dbe7ff;--ok:#16a34a;--ok2:#dcf5e4;--wait:#d97706;--track:#e3e9f1;} 
+
+text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:var(--tx)}
+.m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace} .mut{fill:var(--mut)} .b{font-weight:700}
+.card{fill:var(--card);stroke:var(--line)} .track{fill:var(--track)}
+.ok{fill:var(--ok)} .acc{fill:var(--acc)}
+.pulse{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(1.5)}}
+.fill{animation:fill 6s ease-out infinite alternate}
+@keyframes fill{from{transform:scaleX(.9)}to{transform:scaleX(1)}}
+.shim{animation:shim 3s linear infinite}
+@keyframes shim{from{transform:translateX(-120px)}to{transform:translateX(560px)}}
+.blink{animation:blink 2.4s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.55}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<defs><clipPath id="c"><rect width="728" height="110" rx="12"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="728" height="110" class="card"/>
+
+<rect width="728" height="110" fill="var(--bg)"/>
+<rect width="728" height="4" class="acc"/>
+<text x="28" y="48" font-size="26" class="b m">dunky13 <tspan class="mut">/</tspan> <tspan style="fill:var(--acc)">control plane</tspan></text>
+<text x="28" y="74" font-size="14" class="mut">Marc Went · Netherlands · Senior full stack developer, Node/TypeScript</text>
+<g font-size="12" class="m">
+<rect x="28" y="84" width="58" height="20" rx="10" fill="var(--acc2)"/><text x="57" y="98" text-anchor="middle">dev</text>
+<rect x="94" y="84" width="76" height="20" rx="10" fill="var(--acc2)"/><text x="132" y="98" text-anchor="middle">staging</text>
+<rect x="178" y="84" width="92" height="20" rx="10" fill="var(--ok2)" stroke="var(--ok)"/><text x="224" y="98" text-anchor="middle">production</text></g>
+<g transform="translate(470 28)"><rect width="230" height="34" rx="17" fill="var(--ok2)" stroke="var(--ok)"/>
+<circle cx="20" cy="17" r="5" class="ok pulse"/><circle cx="20" cy="17" r="5" class="ok"/>
+<text x="34" y="22" font-size="13" class="b m" style="fill:var(--ok)">all systems shipping</text></g>
+<text x="700" y="96" text-anchor="end" font-size="11" class="mut m">as of Dec 2026</text>
+</g></svg>

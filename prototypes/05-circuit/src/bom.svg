@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 278" width="800" height="278" role="img">
+<title>Bill of materials: seven side projects J1 to J7</title>
+<style>
+/*@light*/svg{--bg:#fbfdff;--grid:#dbe6f5;--trace:#1d4ed8;--pulse:#dc2626;--ink:#0f2a5c;--dim:#46618f;--pkg:#eef4ff;--pad:#1d4ed8;--hole:#fff;--acc:#dc2626;}/*@end*/
+/*@dark*/svg{--bg:#0c2a1c;--grid:#14402b;--trace:#c9923a;--pulse:#ffe08a;--ink:#f1f5ee;--dim:#a8c4b0;--pkg:#0a2016;--pad:#e2b04f;--hole:#0d1117;--acc:#ffe08a;}/*@end*/
+.bg{fill:var(--bg)}.gr{stroke:var(--grid);stroke-width:1;fill:none}
+.t{stroke:var(--trace);stroke-width:4;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.p{stroke:var(--pulse);stroke-width:4;fill:none;stroke-linecap:round;stroke-dasharray:14 186;animation:fl 3s linear infinite}
+.p2{animation-delay:-1s}.p3{animation-delay:-2s}
+@keyframes fl{to{stroke-dashoffset:-200}}
+.pk{fill:var(--pkg);stroke:var(--ink);stroke-width:2.5}
+.pd{fill:var(--pad)}.hl{fill:var(--hole);stroke:var(--ink);stroke-width:2}
+.ink{fill:var(--ink)}.dim{fill:var(--dim)}.acc{fill:var(--acc)}.ln{stroke:var(--ink);stroke-width:2;fill:none}.ac{stroke:var(--acc);stroke-width:2;fill:none}
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (prefers-reduced-motion:reduce){*{animation:none !important}}
+</style>
+<rect class="bg" width="800" height="278"/>
+<path class="gr" d="M0 0V278M40 0V278M80 0V278M120 0V278M160 0V278M200 0V278M240 0V278M280 0V278M320 0V278M360 0V278M400 0V278M440 0V278M480 0V278M520 0V278M560 0V278M600 0V278M640 0V278M680 0V278M720 0V278M760 0V278M800 0V278M0 0H800M0 40H800M0 80H800M0 120H800M0 160H800M0 200H800M0 240H800"/>
+<text class="m acc" x="24" y="34" font-size="16" font-weight="700">BILL OF MATERIALS · ALSO BUILT</text><rect class="pk" x="24" y="56" width="176" height="96" rx="6"/><circle class="pd" cx="40" cy="74" r="6"/><text class="m acc" x="54" y="79" font-size="15" font-weight="700">J1</text><text class="s ink" x="38" y="112" font-size="16" font-weight="700">FilaBridge</text><text class="m dim" x="38" y="136" font-size="12">Go · 3D printers</text><rect class="pk" x="214" y="56" width="176" height="96" rx="6"/><circle class="pd" cx="230" cy="74" r="6"/><text class="m acc" x="244" y="79" font-size="15" font-weight="700">J2</text><text class="s ink" x="228" y="112" font-size="16" font-weight="700">SVG dark/light</text><text class="m dim" x="228" y="136" font-size="12">polymorph</text><rect class="pk" x="404" y="56" width="176" height="96" rx="6"/><circle class="pd" cx="420" cy="74" r="6"/><text class="m acc" x="434" y="79" font-size="15" font-weight="700">J3</text><text class="s ink" x="418" y="112" font-size="16" font-weight="700">Notary Watch</text><text class="m dim" x="418" y="136" font-size="12">SwiftUI · macOS</text><rect class="pk" x="594" y="56" width="176" height="96" rx="6"/><circle class="pd" cx="610" cy="74" r="6"/><text class="m acc" x="624" y="79" font-size="15" font-weight="700">J4</text><text class="s ink" x="608" y="112" font-size="16" font-weight="700">Mark Files As</text><text class="m dim" x="608" y="136" font-size="12">Chrome extension</text><rect class="pk" x="24" y="166" width="176" height="96" rx="6"/><circle class="pd" cx="40" cy="184" r="6"/><text class="m acc" x="54" y="189" font-size="15" font-weight="700">J5</text><text class="s ink" x="38" y="222" font-size="14" font-weight="700">Proxmox + OPNsense</text><text class="m dim" x="38" y="246" font-size="12">Go · one binary</text><rect class="pk" x="214" y="166" width="176" height="96" rx="6"/><circle class="pd" cx="230" cy="184" r="6"/><text class="m acc" x="244" y="189" font-size="15" font-weight="700">J6</text><text class="s ink" x="228" y="222" font-size="16" font-weight="700">Popul8</text><text class="m dim" x="228" y="246" font-size="12">CSV + SVG templates</text><rect class="pk" x="404" y="166" width="176" height="96" rx="6"/><circle class="pd" cx="420" cy="184" r="6"/><text class="m acc" x="434" y="189" font-size="15" font-weight="700">J7</text><text class="s ink" x="418" y="222" font-size="14" font-weight="700">outlook_unsafelink</text><text class="m dim" x="418" y="246" font-size="12">removes safelinks</text>
+</svg>

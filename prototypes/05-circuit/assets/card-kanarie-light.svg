@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330" width="400" height="330" role="img">
+<title>U3 KANARIE datasheet</title>
+<style>
+svg{--bg:#fbfdff;--grid:#dbe6f5;--trace:#1d4ed8;--pulse:#dc2626;--ink:#0f2a5c;--dim:#46618f;--pkg:#eef4ff;--pad:#1d4ed8;--hole:#fff;--acc:#dc2626;}
+
+.bg{fill:var(--bg)}.gr{stroke:var(--grid);stroke-width:1;fill:none}
+.t{stroke:var(--trace);stroke-width:4;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.p{stroke:var(--pulse);stroke-width:4;fill:none;stroke-linecap:round;stroke-dasharray:14 186;animation:fl 3s linear infinite}
+.p2{animation-delay:-1s}.p3{animation-delay:-2s}
+@keyframes fl{to{stroke-dashoffset:-200}}
+.pk{fill:var(--pkg);stroke:var(--ink);stroke-width:2.5}
+.pd{fill:var(--pad)}.hl{fill:var(--hole);stroke:var(--ink);stroke-width:2}
+.ink{fill:var(--ink)}.dim{fill:var(--dim)}.acc{fill:var(--acc)}.ln{stroke:var(--ink);stroke-width:2;fill:none}.ac{stroke:var(--acc);stroke-width:2;fill:none}
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (prefers-reduced-motion:reduce){*{animation:none !important}}
+</style>
+<rect class="bg" width="400" height="330"/>
+<path class="gr" d="M0 0V330M40 0V330M80 0V330M120 0V330M160 0V330M200 0V330M240 0V330M280 0V330M320 0V330M360 0V330M400 0V330M0 0H400M0 40H400M0 80H400M0 120H400M0 160H400M0 200H400M0 240H400M0 280H400M0 320H400"/>
+<rect class="pk" x="14" y="14" width="372" height="302" rx="8"/><text class="m acc" x="34" y="48" font-size="15" font-weight="700">U3 · KAN-003 / free</text><text class="s ink" x="34" y="80" font-size="28" font-weight="800">KANARIE</text><text class="s dim" x="34" y="106" font-size="14">Menu bar app for macOS</text><line class="ln" x1="34" x2="366" y1="120" y2="120" opacity=".5"/><circle class="pd" cx="44" cy="137" r="9"/><text class="m bgt" x="44" y="141" text-anchor="middle" font-size="11" font-weight="700" fill="var(--bg)">1</text><path class="t" d="M54 137H74" stroke-width="3"/><text class="m ink" x="84" y="142" font-size="14">LISTS software on your Mac</text><circle class="pd" cx="44" cy="169" r="9"/><text class="m bgt" x="44" y="173" text-anchor="middle" font-size="11" font-weight="700" fill="var(--bg)">2</text><path class="t" d="M54 169H74" stroke-width="3"/><text class="m ink" x="84" y="174" font-size="14">FLAGS what sends telemetry</text><circle class="pd" cx="44" cy="201" r="9"/><text class="m bgt" x="44" y="205" text-anchor="middle" font-size="11" font-weight="700" fill="var(--bg)">3</text><path class="t" d="M54 201H74" stroke-width="3"/><text class="m ink" x="84" y="206" font-size="14">SHOWS how to switch it off</text><circle class="pd" cx="44" cy="233" r="9"/><text class="m bgt" x="44" y="237" text-anchor="middle" font-size="11" font-weight="700" fill="var(--bg)">4</text><path class="t" d="M54 233H74" stroke-width="3"/><text class="m ink" x="84" y="238" font-size="14">sends no telemetry itself</text><text class="m dim" x="34" y="300" font-size="13">open-source · Arie the canary</text>
+</svg>
